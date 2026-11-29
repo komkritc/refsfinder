@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+*.part
+RefsFinder.conf
+.env
+.claude/
+bibChecker_cli/
+iot_esp/

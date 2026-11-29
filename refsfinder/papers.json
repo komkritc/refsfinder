@@ -1,0 +1,3868 @@
+[
+  {
+    "id": "https://openalex.org/W4416704736",
+    "doi": "https://doi.org/10.26868/25222708.2025.1472",
+    "title": "Real-time Occupancy Detection and Tracking for HVAC Control in an Office Building",
+    "display_name": "Real-time Occupancy Detection and Tracking for HVAC Control in an Office Building",
+    "alternate_titles": [],
+    "relevance_score": 52.440853,
+    "publication_year": 2025,
+    "publication_date": "2025-08-24",
+    "ids": {
+      "openalex": "https://openalex.org/W4416704736",
+      "doi": "https://doi.org/10.26868/25222708.2025.1472"
+    },
+    "language": "en",
+    "primary_location": {
+      "id": "doi:10.26868/25222708.2025.1472",
+      "doi": "https://doi.org/10.26868/25222708.2025.1472",
+      "is_oa": true,
+      "landing_page_url": "https://doi.org/10.26868/25222708.2025.1472",
+      "pdf_url": "https://publications.ibpsa.org/proceedings/bs/2025/papers/bs2025_1472.pdf",
+      "source": {
+        "id": "https://openalex.org/S4220651895",
+        "display_name": "Building Simulation Conference proceedings",
+        "issn_l": "2522-2708",
+        "issn": [
+          "2522-2708"
+        ],
+        "is_oa": false,
+        "is_in_doaj": false,
+        "is_core": false,
+        "listed_in": [
+          "norway-1"
+        ],
+        "host_organization": null,
+        "host_organization_name": null,
+        "host_organization_lineage": [],
+        "host_organization_lineage_names": [],
+        "type": "conference"
+      },
+      "license": null,
+      "license_id": null,
+      "version": "publishedVersion",
+      "is_accepted": true,
+      "is_published": true,
+      "raw_source_name": "Building Simulation Conference Proceedings",
+      "raw_type": "proceedings-article"
+    },
+    "parent_works": [
+      {
+        "id": "https://openalex.org/W4416704959",
+        "display_name": "Proceedings of Building Simulation 2025: 19th Conference of IBPSA",
+        "relationship": "volume",
+        "link_type": "volume"
+      }
+    ],
+    "lineage": [
+      "https://openalex.org/W4416704736",
+      "https://openalex.org/W4416704959"
+    ],
+    "child_works_count": 0,
+    "pull_notice_works": [],
+    "type": "conference-paper",
+    "is_traditional": true,
+    "indexed_in": [
+      "crossref"
+    ],
+    "open_access": {
+      "is_oa": true,
+      "oa_status": "bronze",
+      "oa_url": "https://publications.ibpsa.org/proceedings/bs/2025/papers/bs2025_1472.pdf",
+      "any_repository_has_fulltext": false
+    },
+    "authorships": [
+      {
+        "author_position": "first",
+        "author": {
+          "id": null,
+          "display_name": "Jun-Sub Kim",
+          "type": null,
+          "orcid": null,
+          "observed_orcids": []
+        },
+        "acted_on_behalf_of": [],
+        "institutions": [
+          {
+            "id": "https://openalex.org/I89015989",
+            "display_name": "Dankook University",
+            "ror": "https://ror.org/058pdbn81",
+            "country_code": "KR",
+            "type": "education",
+            "lineage": [
+              "https://openalex.org/I89015989"
+            ]
+          }
+        ],
+        "countries": [
+          "KR"
+        ],
+        "is_corresponding": false,
+        "contributor_roles": [],
+        "raw_author_name": "Jun-Sub Kim",
+        "raw_affiliation_strings": [
+          "Dankook University , Yongin , Republic of Korea"
+        ],
+        "raw_orcid": null,
+        "affiliations": [
+          {
+            "raw_affiliation_string": "Dankook University , Yongin , Republic of Korea",
+            "institution_ids": [
+              "https://openalex.org/I89015989"
+            ]
+          }
+        ]
+      },
+      {
+        "author_position": "middle",
+        "author": {
+          "id": "https://openalex.org/A5101553233",
+          "display_name": "Sun Ho Kim",
+          "type": null,
+          "orcid": "https://orcid.org/0000-0003-2806-6696",
+          "observed_orcids": [
+            "https://orcid.org/0000-0003-2806-6696"
+          ]
+        },
+        "acted_on_behalf_of": [],
+        "institutions": [
+          {
+            "id": "https://openalex.org/I89015989",
+            "display_name": "Dankook University",
+            "ror": "https://ror.org/058pdbn81",
+            "country_code": "KR",
+            "type": "education",
+            "lineage": [
+              "https://openalex.org/I89015989"
+            ]
+          }
+        ],
+        "countries": [
+          "KR"
+        ],
+        "is_corresponding": false,
+        "contributor_roles": [],
+        "raw_author_name": "Sun Ho Kim",
+        "raw_affiliation_strings": [
+          "Dankook University , Yongin , Republic of Korea"
+        ],
+        "raw_orcid": null,
+        "affiliations": [
+          {
+            "raw_affiliation_string": "Dankook University , Yongin , Republic of Korea",
+            "institution_ids": [
+              "https://openalex.org/I89015989"
+            ]
+          }
+        ]
+      },
+      {
+        "author_position": "last",
+        "author": {
+          "id": null,
+          "display_name": "Moon Hyeun Jun",
+          "type": null,
+          "orcid": null,
+          "observed_orcids": []
+        },
+        "acted_on_behalf_of": [],
+        "institutions": [],
+        "countries": [],
+        "is_corresponding": false,
+        "contributor_roles": [],
+        "raw_author_name": "Moon Hyeun Jun",
+        "raw_affiliation_strings": [],
+        "raw_orcid": null,
+        "affiliations": []
+      }
+    ],
+    "institutions": [],
+    "countries_distinct_count": 1,
+    "institutions_distinct_count": 1,
+    "corresponding_author_ids": [],
+    "corresponding_institution_ids": [],
+    "apc_list": null,
+    "apc_paid": null,
+    "fwci": 1.8499,
+    "is_authors_truncated": false,
+    "has_fulltext": true,
+    "cited_by_count": 1,
+    "reviewed_by_count": 0,
+    "citation_normalized_percentile": {
+      "value": 0.72571909,
+      "is_in_top_1_percent": false,
+      "is_in_top_10_percent": false
+    },
+    "cited_by_percentile_year": {
+      "min": 89,
+      "max": 93
+    },
+    "biblio": {
+      "volume": "19",
+      "issue": null,
+      "first_page": null,
+      "last_page": null
+    },
+    "is_retracted": false,
+    "is_pulled": false,
+    "is_paratext": false,
+    "is_xpac": false,
+    "primary_topic": {
+      "id": "https://openalex.org/T10121",
+      "display_name": "Building Energy and Comfort Optimization",
+      "score": 0.6215999722480774,
+      "subfield": {
+        "id": "https://openalex.org/subfields/2215",
+        "display_name": "Building and Construction"
+      },
+      "field": {
+        "id": "https://openalex.org/fields/22",
+        "display_name": "Engineering"
+      },
+      "domain": {
+        "id": "https://openalex.org/domains/3",
+        "display_name": "Physical Sciences"
+      }
+    },
+    "topics": [
+      {
+        "id": "https://openalex.org/T10121",
+        "display_name": "Building Energy and Comfort Optimization",
+        "score": 0.6215999722480774,
+        "subfield": {
+          "id": "https://openalex.org/subfields/2215",
+          "display_name": "Building and Construction"
+        },
+        "field": {
+          "id": "https://openalex.org/fields/22",
+          "display_name": "Engineering"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/3",
+          "display_name": "Physical Sciences"
+        }
+      },
+      {
+        "id": "https://openalex.org/T10331",
+        "display_name": "Video Surveillance and Tracking Methods",
+        "score": 0.32030001282691956,
+        "subfield": {
+          "id": "https://openalex.org/subfields/1707",
+          "display_name": "Computer Vision and Pattern Recognition"
+        },
+        "field": {
+          "id": "https://openalex.org/fields/17",
+          "display_name": "Computer Science"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/3",
+          "display_name": "Physical Sciences"
+        }
+      },
+      {
+        "id": "https://openalex.org/T10036",
+        "display_name": "Advanced Neural Network Applications",
+        "score": 0.028999999165534973,
+        "subfield": {
+          "id": "https://openalex.org/subfields/1707",
+          "display_name": "Computer Vision and Pattern Recognition"
+        },
+        "field": {
+          "id": "https://openalex.org/fields/17",
+          "display_name": "Computer Science"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/3",
+          "display_name": "Physical Sciences"
+        }
+      }
+    ],
+    "keywords": [
+      {
+        "id": "https://openalex.org/keywords/occupancy-detection",
+        "display_name": "occupancy detection",
+        "score": 0.8920000195503235
+      },
+      {
+        "id": "https://openalex.org/keywords/occupant-tracking",
+        "display_name": "occupant tracking",
+        "score": 0.8479999899864197
+      },
+      {
+        "id": "https://openalex.org/keywords/hvac-control",
+        "display_name": "HVAC control",
+        "score": 0.7770000100135803
+      },
+      {
+        "id": "https://openalex.org/keywords/office-buildings",
+        "display_name": "office buildings",
+        "score": 0.9459999799728394
+      },
+      {
+        "id": "https://openalex.org/keywords/yolov8",
+        "display_name": "YOLOv8",
+        "score": 0.878000020980835
+      },
+      {
+        "id": "https://openalex.org/keywords/deepsort",
+        "display_name": "DeepSORT",
+        "score": 0.9990000128746033
+      },
+      {
+        "id": "https://openalex.org/keywords/people-counting",
+        "display_name": "people counting",
+        "score": 0.6499999761581421
+      },
+      {
+        "id": "https://openalex.org/keywords/instance-segmentation",
+        "display_name": "instance segmentation",
+        "score": 0.7160000205039978
+      },
+      {
+        "id": "https://openalex.org/keywords/privacy-preserving-tracking",
+        "display_name": "privacy-preserving tracking",
+        "score": 0.7990000247955322
+      },
+      {
+        "id": "https://openalex.org/keywords/energy-simulation",
+        "display_name": "energy simulation",
+        "score": 0.3840000033378601
+      },
+      {
+        "id": "https://openalex.org/keywords/energyplus",
+        "display_name": "EnergyPlus",
+        "score": 0.6259999871253967
+      }
+    ],
+    "concepts": [
+      {
+        "id": "https://openalex.org/C122346748",
+        "wikidata": "https://www.wikidata.org/wiki/Q1798773",
+        "display_name": "HVAC",
+        "level": 3,
+        "score": 0.8445000052452087
+      },
+      {
+        "id": "https://openalex.org/C41008148",
+        "wikidata": "https://www.wikidata.org/wiki/Q21198",
+        "display_name": "Computer science",
+        "level": 0,
+        "score": 0.647599995136261
+      },
+      {
+        "id": "https://openalex.org/C68387754",
+        "wikidata": "https://www.wikidata.org/wiki/Q7271585",
+        "display_name": "Schedule",
+        "level": 2,
+        "score": 0.5580000281333923
+      },
+      {
+        "id": "https://openalex.org/C2778869765",
+        "wikidata": "https://www.wikidata.org/wiki/Q6028363",
+        "display_name": "Inefficiency",
+        "level": 2,
+        "score": 0.5220999717712402
+      },
+      {
+        "id": "https://openalex.org/C26517878",
+        "wikidata": "https://www.wikidata.org/wiki/Q228039",
+        "display_name": "Key (lock)",
+        "level": 2,
+        "score": 0.48969998955726624
+      },
+      {
+        "id": "https://openalex.org/C2775936607",
+        "wikidata": "https://www.wikidata.org/wiki/Q466845",
+        "display_name": "Tracking (education)",
+        "level": 2,
+        "score": 0.48660001158714294
+      },
+      {
+        "id": "https://openalex.org/C183356978",
+        "wikidata": "https://www.wikidata.org/wiki/Q1779213",
+        "display_name": "Tracking error",
+        "level": 3,
+        "score": 0.47350001335144043
+      },
+      {
+        "id": "https://openalex.org/C112972136",
+        "wikidata": "https://www.wikidata.org/wiki/Q7595718",
+        "display_name": "Stability (learning theory)",
+        "level": 2,
+        "score": 0.47130000591278076
+      },
+      {
+        "id": "https://openalex.org/C200601418",
+        "wikidata": "https://www.wikidata.org/wiki/Q2193887",
+        "display_name": "Reliability engineering",
+        "level": 1,
+        "score": 0.45879998803138733
+      },
+      {
+        "id": "https://openalex.org/C160331591",
+        "wikidata": "https://www.wikidata.org/wiki/Q7075743",
+        "display_name": "Occupancy",
+        "level": 2,
+        "score": 0.4447999894618988
+      },
+      {
+        "id": "https://openalex.org/C79403827",
+        "wikidata": "https://www.wikidata.org/wiki/Q3988",
+        "display_name": "Real-time computing",
+        "level": 1,
+        "score": 0.43650001287460327
+      },
+      {
+        "id": "https://openalex.org/C106527866",
+        "wikidata": "https://www.wikidata.org/wiki/Q1489497",
+        "display_name": "Building management system",
+        "level": 3,
+        "score": 0.42820000648498535
+      },
+      {
+        "id": "https://openalex.org/C83931994",
+        "wikidata": "https://www.wikidata.org/wiki/Q1149653",
+        "display_name": "Building automation",
+        "level": 2,
+        "score": 0.40470001101493835
+      },
+      {
+        "id": "https://openalex.org/C154586513",
+        "wikidata": "https://www.wikidata.org/wiki/Q4420972",
+        "display_name": "Tracking system",
+        "level": 3,
+        "score": 0.40369999408721924
+      },
+      {
+        "id": "https://openalex.org/C2742236",
+        "wikidata": "https://www.wikidata.org/wiki/Q924713",
+        "display_name": "Efficient energy use",
+        "level": 2,
+        "score": 0.374099999666214
+      },
+      {
+        "id": "https://openalex.org/C2775924081",
+        "wikidata": "https://www.wikidata.org/wiki/Q55608371",
+        "display_name": "Control (management)",
+        "level": 2,
+        "score": 0.3677999973297119
+      },
+      {
+        "id": "https://openalex.org/C186370098",
+        "wikidata": "https://www.wikidata.org/wiki/Q442787",
+        "display_name": "Energy (signal processing)",
+        "level": 2,
+        "score": 0.35089999437332153
+      },
+      {
+        "id": "https://openalex.org/C63479239",
+        "wikidata": "https://www.wikidata.org/wiki/Q7353546",
+        "display_name": "Robustness (evolution)",
+        "level": 3,
+        "score": 0.32580000162124634
+      },
+      {
+        "id": "https://openalex.org/C2780165032",
+        "wikidata": "https://www.wikidata.org/wiki/Q16869822",
+        "display_name": "Energy consumption",
+        "level": 2,
+        "score": 0.304500013589859
+      },
+      {
+        "id": "https://openalex.org/C17500928",
+        "wikidata": "https://www.wikidata.org/wiki/Q959968",
+        "display_name": "Control system",
+        "level": 2,
+        "score": 0.3025999963283539
+      },
+      {
+        "id": "https://openalex.org/C44154836",
+        "wikidata": "https://www.wikidata.org/wiki/Q45045",
+        "display_name": "Simulation",
+        "level": 1,
+        "score": 0.28700000047683716
+      },
+      {
+        "id": "https://openalex.org/C7817414",
+        "wikidata": "https://www.wikidata.org/wiki/Q1779504",
+        "display_name": "Energy management",
+        "level": 3,
+        "score": 0.27869999408721924
+      },
+      {
+        "id": "https://openalex.org/C103088060",
+        "wikidata": "https://www.wikidata.org/wiki/Q1062839",
+        "display_name": "Error detection and correction",
+        "level": 2,
+        "score": 0.274399995803833
+      },
+      {
+        "id": "https://openalex.org/C133731056",
+        "wikidata": "https://www.wikidata.org/wiki/Q4917288",
+        "display_name": "Control engineering",
+        "level": 1,
+        "score": 0.2736000120639801
+      },
+      {
+        "id": "https://openalex.org/C124101348",
+        "wikidata": "https://www.wikidata.org/wiki/Q172491",
+        "display_name": "Data mining",
+        "level": 1,
+        "score": 0.2678000032901764
+      },
+      {
+        "id": "https://openalex.org/C43214815",
+        "wikidata": "https://www.wikidata.org/wiki/Q7310987",
+        "display_name": "Reliability (semiconductor)",
+        "level": 3,
+        "score": 0.2653000056743622
+      },
+      {
+        "id": "https://openalex.org/C89600930",
+        "wikidata": "https://www.wikidata.org/wiki/Q1423946",
+        "display_name": "Segmentation",
+        "level": 2,
+        "score": 0.26089999079704285
+      },
+      {
+        "id": "https://openalex.org/C2780440489",
+        "wikidata": "https://www.wikidata.org/wiki/Q5227278",
+        "display_name": "Data-driven",
+        "level": 2,
+        "score": 0.25450000166893005
+      }
+    ],
+    "mesh": [],
+    "locations_count": 1,
+    "locations": [
+      {
+        "id": "doi:10.26868/25222708.2025.1472",
+        "doi": "https://doi.org/10.26868/25222708.2025.1472",
+        "is_oa": true,
+        "landing_page_url": "https://doi.org/10.26868/25222708.2025.1472",
+        "pdf_url": "https://publications.ibpsa.org/proceedings/bs/2025/papers/bs2025_1472.pdf",
+        "source": {
+          "id": "https://openalex.org/S4220651895",
+          "display_name": "Building Simulation Conference proceedings",
+          "issn_l": "2522-2708",
+          "issn": [
+            "2522-2708"
+          ],
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": false,
+          "listed_in": [
+            "norway-1"
+          ],
+          "host_organization": null,
+          "host_organization_name": null,
+          "host_organization_lineage": [],
+          "host_organization_lineage_names": [],
+          "type": "conference"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Building Simulation Conference Proceedings",
+        "raw_type": "proceedings-article"
+      }
+    ],
+    "best_oa_location": {
+      "id": "doi:10.26868/25222708.2025.1472",
+      "doi": "https://doi.org/10.26868/25222708.2025.1472",
+      "is_oa": true,
+      "landing_page_url": "https://doi.org/10.26868/25222708.2025.1472",
+      "pdf_url": "https://publications.ibpsa.org/proceedings/bs/2025/papers/bs2025_1472.pdf",
+      "source": {
+        "id": "https://openalex.org/S4220651895",
+        "display_name": "Building Simulation Conference proceedings",
+        "issn_l": "2522-2708",
+        "issn": [
+          "2522-2708"
+        ],
+        "is_oa": false,
+        "is_in_doaj": false,
+        "is_core": false,
+        "listed_in": [
+          "norway-1"
+        ],
+        "host_organization": null,
+        "host_organization_name": null,
+        "host_organization_lineage": [],
+        "host_organization_lineage_names": [],
+        "type": "conference"
+      },
+      "license": null,
+      "license_id": null,
+      "version": "publishedVersion",
+      "is_accepted": true,
+      "is_published": true,
+      "raw_source_name": "Building Simulation Conference Proceedings",
+      "raw_type": "proceedings-article"
+    },
+    "sustainable_development_goals": [
+      {
+        "display_name": "Sustainable cities and communities",
+        "score": 0.5142999887466431,
+        "id": "https://metadata.un.org/sdg/11"
+      }
+    ],
+    "study_designs": [],
+    "awards": [
+      {
+        "id": "https://openalex.org/G2341629806",
+        "display_name": null,
+        "funder_award_id": "RS-2021-KP002461",
+        "funder_id": "https://openalex.org/F4320321681",
+        "funder_display_name": "Ministry of Trade, Industry and Energy"
+      },
+      {
+        "id": "https://openalex.org/G5338430277",
+        "display_name": null,
+        "funder_award_id": "RS-2021-KP002461",
+        "funder_id": "https://openalex.org/F4320335199",
+        "funder_display_name": "Korea Institute of Energy Technology Evaluation and Planning"
+      },
+      {
+        "id": "https://openalex.org/G5401240823",
+        "display_name": null,
+        "funder_award_id": "RS-2021-KP002462",
+        "funder_id": "https://openalex.org/F4320321681",
+        "funder_display_name": "Ministry of Trade, Industry and Energy"
+      }
+    ],
+    "funders": [
+      {
+        "id": "https://openalex.org/F4320321681",
+        "display_name": "Ministry of Trade, Industry and Energy",
+        "ror": "https://ror.org/008nkqk13"
+      },
+      {
+        "id": "https://openalex.org/F4320335199",
+        "display_name": "Korea Institute of Energy Technology Evaluation and Planning",
+        "ror": "https://ror.org/02zq38y32"
+      }
+    ],
+    "has_content": {
+      "grobid_xml": true,
+      "pdf": true
+    },
+    "content_urls": {
+      "pdf": "https://content.openalex.org/works/W4416704736.pdf",
+      "grobid_xml": "https://content.openalex.org/works/W4416704736.grobid-xml"
+    },
+    "referenced_works_count": 13,
+    "referenced_works": [
+      "https://openalex.org/W2051607409",
+      "https://openalex.org/W2603203130",
+      "https://openalex.org/W2741280287",
+      "https://openalex.org/W3013416559",
+      "https://openalex.org/W3132576305",
+      "https://openalex.org/W4291912781",
+      "https://openalex.org/W4293370956",
+      "https://openalex.org/W4319866011",
+      "https://openalex.org/W4376615524",
+      "https://openalex.org/W4390587079",
+      "https://openalex.org/W4400392038",
+      "https://openalex.org/W4404421289",
+      "https://openalex.org/W4405781739"
+    ],
+    "related_works": [
+      "https://openalex.org/W4411243619",
+      "https://openalex.org/W7166670407",
+      "https://openalex.org/W4409724903",
+      "https://openalex.org/W4410814906",
+      "https://openalex.org/W4395090301",
+      "https://openalex.org/W2896690673",
+      "https://openalex.org/W4413122031",
+      "https://openalex.org/W4297497248",
+      "https://openalex.org/W7128600708",
+      "https://openalex.org/W3115668098"
+    ],
+    "abstract_inverted_index": {
+      "The": [
+        0,
+        214
+      ],
+      "efficient": [
+        1
+      ],
+      "management": [
+        2
+      ],
+      "of": [
+        3,
+        15,
+        103,
+        155,
+        201
+      ],
+      "energy": [
+        4
+      ],
+      "in": [
+        5,
+        92,
+        111
+      ],
+      "office": [
+        6
+      ],
+      "buildings": [
+        7
+      ],
+      "is": [
+        8,
+        46,
+        88,
+        107
+      ],
+      "contingent": [
+        9
+      ],
+      "upon": [
+        10
+      ],
+      "the": [
+        11,
+        100,
+        146,
+        161,
+        165,
+        169,
+        194,
+        229,
+        254
+      ],
+      "accurate": [
+        12,
+        224
+      ],
+      "real-time": [
+        13,
+        216
+      ],
+      "detection": [
+        14,
+        75
+      ],
+      "occupancy.": [
+        16,
+        34
+      ],
+      "Conventional": [
+        17
+      ],
+      "HVAC": [
+        18,
+        251
+      ],
+      "systems,": [
+        19
+      ],
+      "often": [
+        20
+      ],
+      "reliant": [
+        21
+      ],
+      "on": [
+        22,
+        43,
+        80
+      ],
+      "fixed": [
+        23,
+        239
+      ],
+      "schedules,": [
+        24
+      ],
+      "struggle": [
+        25
+      ],
+      "with": [
+        26,
+        32,
+        145
+      ],
+      "inefficiency": [
+        27
+      ],
+      "due": [
+        28,
+        55
+      ],
+      "to": [
+        29,
+        51,
+        56,
+        141,
+        180,
+        236,
+        259
+      ],
+      "a": [
+        30,
+        39,
+        108,
+        131,
+        150,
+        157,
+        182,
+        220,
+        237,
+        245
+      ],
+      "mismatch": [
+        31
+      ],
+      "actual": [
+        33
+      ],
+      "While": [
+        35
+      ],
+      "vision-based": [
+        36
+      ],
+      "systems": [
+        37
+      ],
+      "offer": [
+        38
+      ],
+      "promising": [
+        40
+      ],
+      "solution,": [
+        41
+      ],
+      "relying": [
+        42
+      ],
+      "detection-only": [
+        44,
+        112
+      ],
+      "models": [
+        45
+      ],
+      "insufficient,": [
+        47
+      ],
+      "as": [
+        48
+      ],
+      "they": [
+        49
+      ],
+      "fail": [
+        50
+      ],
+      "provide": [
+        52
+      ],
+      "reliable": [
+        53
+      ],
+      "counts": [
+        54
+      ],
+      "significant": [
+        57
+      ],
+      "tracking": [
+        58,
+        77,
+        137
+      ],
+      "errors": [
+        59,
+        234
+      ],
+      "like": [
+        60
+      ],
+      "ID": [
+        61,
+        104
+      ],
+      "fragmentation.": [
+        62
+      ],
+      "To": [
+        63
+      ],
+      "address": [
+        64
+      ],
+      "this": [
+        65,
+        68,
+        118,
+        202
+      ],
+      "specific": [
+        66
+      ],
+      "limitation,": [
+        67
+      ],
+      "study": [
+        69,
+        242
+      ],
+      "proposes": [
+        70
+      ],
+      "and": [
+        71,
+        76,
+        82,
+        223,
+        231,
+        265
+      ],
+      "validates": [
+        72
+      ],
+      "an": [
+        73,
+        210
+      ],
+      "integrated": [
+        74
+      ],
+      "framework": [
+        78,
+        125,
+        170,
+        248
+      ],
+      "based": [
+        79
+      ],
+      "YOLOv8": [
+        81
+      ],
+      "DeepSORT.The": [
+        83
+      ],
+      "proposed": [
+        84,
+        147
+      ],
+      "framework\u2019s": [
+        85
+      ],
+      "key": [
+        86
+      ],
+      "strength": [
+        87
+      ],
+      "its": [
+        89
+      ],
+      "superior": [
+        90,
+        142
+      ],
+      "performance": [
+        91
+      ],
+      "maintaining": [
+        93
+      ],
+      "consistent": [
+        94
+      ],
+      "occupant": [
+        95
+      ],
+      "IDs.": [
+        96
+      ],
+      "This": [
+        97,
+        136,
+        241
+      ],
+      "capability": [
+        98,
+        179
+      ],
+      "overcomes": [
+        99
+      ],
+      "critical": [
+        101
+      ],
+      "issue": [
+        102
+      ],
+      "fragmentation,": [
+        105
+      ],
+      "which": [
+        106
+      ],
+      "common": [
+        109
+      ],
+      "failure": [
+        110
+      ],
+      "approaches.": [
+        113
+      ],
+      "A": [
+        114
+      ],
+      "case-study": [
+        115
+      ],
+      "analysis": [
+        116
+      ],
+      "demonstrated": [
+        117,
+        219
+      ],
+      "stability:": [
+        119
+      ],
+      "for": [
+        120,
+        186,
+        197,
+        249
+      ],
+      "113": [
+        121
+      ],
+      "unique": [
+        122
+      ],
+      "individuals,": [
+        123
+      ],
+      "our": [
+        124
+      ],
+      "assigned": [
+        126
+      ],
+      "only": [
+        127
+      ],
+      "125": [
+        128
+      ],
+      "IDs,": [
+        129
+      ],
+      "whereas": [
+        130
+      ],
+      "YOLO-only": [
+        132,
+        166
+      ],
+      "model": [
+        133
+      ],
+      "generated": [
+        134
+      ],
+      "867.": [
+        135
+      ],
+      "stability": [
+        138
+      ],
+      "directly": [
+        139
+      ],
+      "translates": [
+        140
+      ],
+      "counting": [
+        143
+      ],
+      "accuracy,": [
+        144
+      ],
+      "system": [
+        148
+      ],
+      "achieving": [
+        149
+      ],
+      "Mean": [
+        151
+      ],
+      "Absolute": [
+        152
+      ],
+      "Error": [
+        153
+      ],
+      "(MAE)": [
+        154
+      ],
+      "4.84,": [
+        156
+      ],
+      "clear": [
+        158
+      ],
+      "improvement": [
+        159
+      ],
+      "over": [
+        160
+      ],
+      "42.05": [
+        162
+      ],
+      "MAE": [
+        163
+      ],
+      "from": [
+        164
+      ],
+      "baseline.": [
+        167
+      ],
+      "Furthermore,": [
+        168
+      ],
+      "addresses": [
+        171
+      ],
+      "privacy": [
+        172
+      ],
+      "concerns": [
+        173
+      ],
+      "by": [
+        174,
+        206
+      ],
+      "leveraging": [
+        175
+      ],
+      "YOLOv8's": [
+        176
+      ],
+      "instance": [
+        177
+      ],
+      "segmentation": [
+        178
+      ],
+      "generate": [
+        181
+      ],
+      "precise": [
+        183
+      ],
+      "pixel-level": [
+        184
+      ],
+      "mask": [
+        185
+      ],
+      "each": [
+        187
+      ],
+      "person,": [
+        188
+      ],
+      "obscuring": [
+        189
+      ],
+      "their": [
+        190
+      ],
+      "appearance": [
+        191
+      ],
+      "while": [
+        192
+      ],
+      "preserving": [
+        193
+      ],
+      "silhouette": [
+        195
+      ],
+      "essential": [
+        196
+      ],
+      "tracking.The": [
+        198
+      ],
+      "practical": [
+        199
+      ],
+      "impact": [
+        200
+      ],
+      "data": [
+        203,
+        257
+      ],
+      "was": [
+        204
+      ],
+      "validated": [
+        205
+      ],
+      "integrating": [
+        207
+      ],
+      "it": [
+        208
+      ],
+      "into": [
+        209
+      ],
+      "EnergyPlus": [
+        211
+      ],
+      "building": [
+        212
+      ],
+      "simulation.": [
+        213
+      ],
+      "resulting": [
+        215
+      ],
+      "load": [
+        217,
+        225
+      ],
+      "schedule": [
+        218
+      ],
+      "more": [
+        221
+      ],
+      "stable": [
+        222
+      ],
+      "prediction,": [
+        226
+      ],
+      "significantly": [
+        227
+      ],
+      "reducing": [
+        228
+      ],
+      "average": [
+        230
+      ],
+      "maximum": [
+        232
+      ],
+      "hourly": [
+        233
+      ],
+      "compared": [
+        235
+      ],
+      "conventional": [
+        238
+      ],
+      "schedule.": [
+        240
+      ],
+      "thus": [
+        243
+      ],
+      "establishes": [
+        244
+      ],
+      "validated,": [
+        246
+      ],
+      "end-to-end": [
+        247
+      ],
+      "demand-driven": [
+        250
+      ],
+      "optimization,": [
+        252
+      ],
+      "providing": [
+        253
+      ],
+      "reliable,": [
+        255
+      ],
+      "privacy-preserving": [
+        256
+      ],
+      "necessary": [
+        258
+      ],
+      "move": [
+        260
+      ],
+      "beyond": [
+        261
+      ],
+      "inefficient,": [
+        262
+      ],
+      "static": [
+        263
+      ],
+      "schedules": [
+        264
+      ],
+      "enable": [
+        266
+      ],
+      "advanced,": [
+        267
+      ],
+      "responsive": [
+        268
+      ],
+      "control": [
+        269
+      ],
+      "strategies.": [
+        270
+      ]
+    },
+    "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4416704736",
+    "counts_by_year": [
+      {
+        "year": 2026,
+        "cited_by_count": 1
+      }
+    ],
+    "updated_date": "2026-11-22T12:46:00.618207",
+    "created_date": "2025-11-27T00:00:00"
+  },
+  {
+    "id": "https://openalex.org/W7117459574",
+    "doi": "https://doi.org/10.3390/app16010335",
+    "title": "Modified Lightweight YOLO v8 Model for Fast and Precise Indoor Occupancy Detection",
+    "display_name": "Modified Lightweight YOLO v8 Model for Fast and Precise Indoor Occupancy Detection",
+    "alternate_titles": [],
+    "relevance_score": 49.920273,
+    "publication_year": 2025,
+    "publication_date": "2025-12-29",
+    "ids": {
+      "openalex": "https://openalex.org/W7117459574",
+      "doi": "https://doi.org/10.3390/app16010335"
+    },
+    "language": "en",
+    "primary_location": {
+      "id": "doi:10.3390/app16010335",
+      "doi": "https://doi.org/10.3390/app16010335",
+      "is_oa": true,
+      "landing_page_url": "https://doi.org/10.3390/app16010335",
+      "pdf_url": "https://www.mdpi.com/2076-3417/16/1/335/pdf?version=1766997096",
+      "source": {
+        "id": "https://openalex.org/S4210205812",
+        "display_name": "Applied Sciences",
+        "issn_l": "2076-3417",
+        "issn": [
+          "2076-3417"
+        ],
+        "is_oa": true,
+        "is_in_doaj": true,
+        "is_core": true,
+        "listed_in": [
+          "anvur-class-a",
+          "anvur-scientific",
+          "cwts-core",
+          "doaj",
+          "norway-1",
+          "oarl",
+          "poland-100",
+          "russia-white-list-2",
+          "vabb-shw"
+        ],
+        "host_organization": "https://openalex.org/P4310310987",
+        "host_organization_name": "Multidisciplinary Digital Publishing Institute",
+        "host_organization_lineage": [
+          "https://openalex.org/P4310310987"
+        ],
+        "host_organization_lineage_names": [
+          "Multidisciplinary Digital Publishing Institute"
+        ],
+        "type": "journal"
+      },
+      "license": "cc-by",
+      "license_id": "https://openalex.org/licenses/cc-by",
+      "version": "publishedVersion",
+      "is_accepted": true,
+      "is_published": true,
+      "raw_source_name": "Applied Sciences",
+      "raw_type": "journal-article"
+    },
+    "parent_works": [],
+    "lineage": [
+      "https://openalex.org/W7117459574"
+    ],
+    "child_works_count": 0,
+    "pull_notice_works": [],
+    "type": "article",
+    "is_traditional": true,
+    "indexed_in": [
+      "crossref",
+      "doaj"
+    ],
+    "open_access": {
+      "is_oa": true,
+      "oa_status": "gold",
+      "oa_url": "https://www.mdpi.com/2076-3417/16/1/335/pdf?version=1766997096",
+      "any_repository_has_fulltext": false
+    },
+    "authorships": [
+      {
+        "author_position": "first",
+        "author": {
+          "id": "https://openalex.org/A5121480571",
+          "display_name": "Hanyuan Zhang",
+          "type": null,
+          "orcid": "https://orcid.org/0000-0002-0862-8316",
+          "observed_orcids": [
+            "https://orcid.org/0000-0002-0862-8316"
+          ]
+        },
+        "acted_on_behalf_of": [],
+        "institutions": [
+          {
+            "id": "https://openalex.org/I44445938",
+            "display_name": "Shandong Jianzhu University",
+            "ror": "https://ror.org/01gbfax37",
+            "country_code": "CN",
+            "type": "education",
+            "lineage": [
+              "https://openalex.org/I44445938"
+            ]
+          }
+        ],
+        "countries": [
+          "CN"
+        ],
+        "is_corresponding": false,
+        "contributor_roles": [
+          {
+            "id": "https://openalex.org/contributor-roles/conceptualization",
+            "display_name": "Conceptualization"
+          },
+          {
+            "id": "https://openalex.org/contributor-roles/data-curation",
+            "display_name": "Data curation"
+          },
+          {
+            "id": "https://openalex.org/contributor-roles/funding-acquisition",
+            "display_name": "Funding acquisition"
+          },
+          {
+            "id": "https://openalex.org/contributor-roles/investigation",
+            "display_name": "Investigation"
+          },
+          {
+            "id": "https://openalex.org/contributor-roles/methodology",
+            "display_name": "Methodology"
+          },
+          {
+            "id": "https://openalex.org/contributor-roles/software",
+            "display_name": "Software"
+          },
+          {
+            "id": "https://openalex.org/contributor-roles/supervision",
+            "display_name": "Supervision"
+          },
+          {
+            "id": "https://openalex.org/contributor-roles/validation",
+            "display_name": "Validation"
+          },
+          {
+            "id": "https://openalex.org/contributor-roles/writing-original-draft",
+            "display_name": "Writing \u2013 original draft"
+          },
+          {
+            "id": "https://openalex.org/contributor-roles/writing-review-editing",
+            "display_name": "Writing \u2013 review & editing"
+          }
+        ],
+        "raw_author_name": "Hanyuan Zhang",
+        "raw_affiliation_strings": [
+          "School of Information and Electrical Engineering, Shandong Jianzhu University, Jinan 250101, China"
+        ],
+        "raw_orcid": "https://orcid.org/0000-0002-0862-8316",
+        "affiliations": [
+          {
+            "raw_affiliation_string": "School of Information and Electrical Engineering, Shandong Jianzhu University, Jinan 250101, China",
+            "institution_ids": [
+              "https://openalex.org/I44445938"
+            ]
+          }
+        ]
+      },
+      {
+        "author_position": "middle",
+        "author": {
+          "id": "https://openalex.org/A5126095896",
+          "display_name": "Luyan Liu",
+          "type": null,
+          "orcid": null,
+          "observed_orcids": []
+        },
+        "acted_on_behalf_of": [],
+        "institutions": [
+          {
+            "id": "https://openalex.org/I44445938",
+            "display_name": "Shandong Jianzhu University",
+            "ror": "https://ror.org/01gbfax37",
+            "country_code": "CN",
+            "type": "education",
+            "lineage": [
+              "https://openalex.org/I44445938"
+            ]
+          }
+        ],
+        "countries": [
+          "CN"
+        ],
+        "is_corresponding": false,
+        "contributor_roles": [
+          {
+            "id": "https://openalex.org/contributor-roles/conceptualization",
+            "display_name": "Conceptualization"
+          },
+          {
+            "id": "https://openalex.org/contributor-roles/data-curation",
+            "display_name": "Data curation"
+          },
+          {
+            "id": "https://openalex.org/contributor-roles/methodology",
+            "display_name": "Methodology"
+          },
+          {
+            "id": "https://openalex.org/contributor-roles/software",
+            "display_name": "Software"
+          },
+          {
+            "id": "https://openalex.org/contributor-roles/validation",
+            "display_name": "Validation"
+          },
+          {
+            "id": "https://openalex.org/contributor-roles/visualization",
+            "display_name": "Visualization"
+          },
+          {
+            "id": "https://openalex.org/contributor-roles/writing-original-draft",
+            "display_name": "Writing \u2013 original draft"
+          },
+          {
+            "id": "https://openalex.org/contributor-roles/writing-review-editing",
+            "display_name": "Writing \u2013 review & editing"
+          }
+        ],
+        "raw_author_name": "Luyan Liu",
+        "raw_affiliation_strings": [
+          "School of Information and Electrical Engineering, Shandong Jianzhu University, Jinan 250101, China"
+        ],
+        "raw_orcid": null,
+        "affiliations": [
+          {
+            "raw_affiliation_string": "School of Information and Electrical Engineering, Shandong Jianzhu University, Jinan 250101, China",
+            "institution_ids": [
+              "https://openalex.org/I44445938"
+            ]
+          }
+        ]
+      },
+      {
+        "author_position": "middle",
+        "author": {
+          "id": "https://openalex.org/A5003494398",
+          "display_name": "Jingxue Bi",
+          "type": null,
+          "orcid": "https://orcid.org/0000-0002-2964-7698",
+          "observed_orcids": [
+            "https://orcid.org/0000-0002-2964-7698"
+          ]
+        },
+        "acted_on_behalf_of": [],
+        "institutions": [
+          {
+            "id": "https://openalex.org/I2800372957",
+            "display_name": "China Electronics Technology Group Corporation",
+            "ror": "https://ror.org/0098hst83",
+            "country_code": "CN",
+            "type": "company",
+            "lineage": [
+              "https://openalex.org/I2800372957"
+            ]
+          }
+        ],
+        "countries": [
+          "CN"
+        ],
+        "is_corresponding": true,
+        "contributor_roles": [
+          {
+            "id": "https://openalex.org/contributor-roles/funding-acquisition",
+            "display_name": "Funding acquisition"
+          },
+          {
+            "id": "https://openalex.org/contributor-roles/project-administration",
+            "display_name": "Project administration"
+          },
+          {
+            "id": "https://openalex.org/contributor-roles/resources",
+            "display_name": "Resources"
+          },
+          {
+            "id": "https://openalex.org/contributor-roles/supervision",
+            "display_name": "Supervision"
+          },
+          {
+            "id": "https://openalex.org/contributor-roles/validation",
+            "display_name": "Validation"
+          },
+          {
+            "id": "https://openalex.org/contributor-roles/writing-original-draft",
+            "display_name": "Writing \u2013 original draft"
+          },
+          {
+            "id": "https://openalex.org/contributor-roles/writing-review-editing",
+            "display_name": "Writing \u2013 review & editing"
+          }
+        ],
+        "raw_author_name": "Jingxue Bi",
+        "raw_affiliation_strings": [
+          "School of Navigation and Internet of Things, Aerospace Information Technology University, Jinan 250299, China",
+          "State Key Laboratory of Comprehensive Space-Time Network and Equipment Technology, The 54th Research Institute of China Electronics Technology Group Corporation, Shijiazhuang 050081, China"
+        ],
+        "raw_orcid": "https://orcid.org/0000-0002-2964-7698",
+        "affiliations": [
+          {
+            "raw_affiliation_string": "School of Navigation and Internet of Things, Aerospace Information Technology University, Jinan 250299, China",
+            "institution_ids": []
+          },
+          {
+            "raw_affiliation_string": "State Key Laboratory of Comprehensive Space-Time Network and Equipment Technology, The 54th Research Institute of China Electronics Technology Group Corporation, Shijiazhuang 050081, China",
+            "institution_ids": [
+              "https://openalex.org/I2800372957"
+            ]
+          }
+        ]
+      },
+      {
+        "author_position": "middle",
+        "author": {
+          "id": "https://openalex.org/A5107930473",
+          "display_name": "Hongbin Liu",
+          "type": null,
+          "orcid": "https://orcid.org/0009-0003-9455-1144",
+          "observed_orcids": [
+            "https://orcid.org/0009-0003-9455-1144"
+          ]
+        },
+        "acted_on_behalf_of": [],
+        "institutions": [
+          {
+            "id": "https://openalex.org/I44445938",
+            "display_name": "Shandong Jianzhu University",
+            "ror": "https://ror.org/01gbfax37",
+            "country_code": "CN",
+            "type": "education",
+            "lineage": [
+              "https://openalex.org/I44445938"
+            ]
+          }
+        ],
+        "countries": [
+          "CN"
+        ],
+        "is_corresponding": false,
+        "contributor_roles": [
+          {
+            "id": "https://openalex.org/contributor-roles/formal-analysis",
+            "display_name": "Formal analysis"
+          },
+          {
+            "id": "https://openalex.org/contributor-roles/funding-acquisition",
+            "display_name": "Funding acquisition"
+          },
+          {
+            "id": "https://openalex.org/contributor-roles/resources",
+            "display_name": "Resources"
+          },
+          {
+            "id": "https://openalex.org/contributor-roles/supervision",
+            "display_name": "Supervision"
+          },
+          {
+            "id": "https://openalex.org/contributor-roles/visualization",
+            "display_name": "Visualization"
+          },
+          {
+            "id": "https://openalex.org/contributor-roles/writing-review-editing",
+            "display_name": "Writing \u2013 review & editing"
+          }
+        ],
+        "raw_author_name": "Hongbin Liu",
+        "raw_affiliation_strings": [
+          "School of Information and Electrical Engineering, Shandong Jianzhu University, Jinan 250101, China"
+        ],
+        "raw_orcid": null,
+        "affiliations": [
+          {
+            "raw_affiliation_string": "School of Information and Electrical Engineering, Shandong Jianzhu University, Jinan 250101, China",
+            "institution_ids": [
+              "https://openalex.org/I44445938"
+            ]
+          }
+        ]
+      },
+      {
+        "author_position": "middle",
+        "author": {
+          "id": "https://openalex.org/A5121502666",
+          "display_name": "Zetao Wen",
+          "type": null,
+          "orcid": "https://orcid.org/0009-0005-5129-7750",
+          "observed_orcids": [
+            "https://orcid.org/0009-0005-5129-7750"
+          ]
+        },
+        "acted_on_behalf_of": [],
+        "institutions": [
+          {
+            "id": "https://openalex.org/I44445938",
+            "display_name": "Shandong Jianzhu University",
+            "ror": "https://ror.org/01gbfax37",
+            "country_code": "CN",
+            "type": "education",
+            "lineage": [
+              "https://openalex.org/I44445938"
+            ]
+          }
+        ],
+        "countries": [
+          "CN"
+        ],
+        "is_corresponding": false,
+        "contributor_roles": [
+          {
+            "id": "https://openalex.org/contributor-roles/data-curation",
+            "display_name": "Data curation"
+          },
+          {
+            "id": "https://openalex.org/contributor-roles/formal-analysis",
+            "display_name": "Formal analysis"
+          },
+          {
+            "id": "https://openalex.org/contributor-roles/project-administration",
+            "display_name": "Project administration"
+          },
+          {
+            "id": "https://openalex.org/contributor-roles/software",
+            "display_name": "Software"
+          },
+          {
+            "id": "https://openalex.org/contributor-roles/visualization",
+            "display_name": "Visualization"
+          },
+          {
+            "id": "https://openalex.org/contributor-roles/writing-review-editing",
+            "display_name": "Writing \u2013 review & editing"
+          }
+        ],
+        "raw_author_name": "Zetao Wen",
+        "raw_affiliation_strings": [
+          "School of Information and Electrical Engineering, Shandong Jianzhu University, Jinan 250101, China"
+        ],
+        "raw_orcid": "https://orcid.org/0009-0005-5129-7750",
+        "affiliations": [
+          {
+            "raw_affiliation_string": "School of Information and Electrical Engineering, Shandong Jianzhu University, Jinan 250101, China",
+            "institution_ids": [
+              "https://openalex.org/I44445938"
+            ]
+          }
+        ]
+      },
+      {
+        "author_position": "middle",
+        "author": {
+          "id": "https://openalex.org/A5002021742",
+          "display_name": "Lingyun Bi",
+          "type": null,
+          "orcid": "https://orcid.org/0009-0007-5722-4223",
+          "observed_orcids": [
+            "https://orcid.org/0009-0007-5722-4223"
+          ]
+        },
+        "acted_on_behalf_of": [],
+        "institutions": [
+          {
+            "id": "https://openalex.org/I75390827",
+            "display_name": "Beijing University of Chemical Technology",
+            "ror": "https://ror.org/00df5yc52",
+            "country_code": "CN",
+            "type": "education",
+            "lineage": [
+              "https://openalex.org/I75390827"
+            ]
+          }
+        ],
+        "countries": [
+          "CN"
+        ],
+        "is_corresponding": false,
+        "contributor_roles": [
+          {
+            "id": "https://openalex.org/contributor-roles/data-curation",
+            "display_name": "Data curation"
+          },
+          {
+            "id": "https://openalex.org/contributor-roles/investigation",
+            "display_name": "Investigation"
+          },
+          {
+            "id": "https://openalex.org/contributor-roles/project-administration",
+            "display_name": "Project administration"
+          },
+          {
+            "id": "https://openalex.org/contributor-roles/software",
+            "display_name": "Software"
+          },
+          {
+            "id": "https://openalex.org/contributor-roles/visualization",
+            "display_name": "Visualization"
+          },
+          {
+            "id": "https://openalex.org/contributor-roles/writing-review-editing",
+            "display_name": "Writing \u2013 review & editing"
+          }
+        ],
+        "raw_author_name": "Lingyun Bi",
+        "raw_affiliation_strings": [
+          "College of Information Science and Technology, Beijing University of Chemical Technology, Beijing 100029, China"
+        ],
+        "raw_orcid": null,
+        "affiliations": [
+          {
+            "raw_affiliation_string": "College of Information Science and Technology, Beijing University of Chemical Technology, Beijing 100029, China",
+            "institution_ids": [
+              "https://openalex.org/I75390827"
+            ]
+          }
+        ]
+      },
+      {
+        "author_position": "last",
+        "author": {
+          "id": "https://openalex.org/A5032045601",
+          "display_name": "Guobiao Yao",
+          "type": null,
+          "orcid": "https://orcid.org/0000-0001-6305-4514",
+          "observed_orcids": [
+            "https://orcid.org/0000-0001-6305-4514"
+          ]
+        },
+        "acted_on_behalf_of": [],
+        "institutions": [
+          {
+            "id": "https://openalex.org/I44445938",
+            "display_name": "Shandong Jianzhu University",
+            "ror": "https://ror.org/01gbfax37",
+            "country_code": "CN",
+            "type": "education",
+            "lineage": [
+              "https://openalex.org/I44445938"
+            ]
+          }
+        ],
+        "countries": [
+          "CN"
+        ],
+        "is_corresponding": false,
+        "contributor_roles": [
+          {
+            "id": "https://openalex.org/contributor-roles/funding-acquisition",
+            "display_name": "Funding acquisition"
+          },
+          {
+            "id": "https://openalex.org/contributor-roles/investigation",
+            "display_name": "Investigation"
+          },
+          {
+            "id": "https://openalex.org/contributor-roles/project-administration",
+            "display_name": "Project administration"
+          },
+          {
+            "id": "https://openalex.org/contributor-roles/resources",
+            "display_name": "Resources"
+          },
+          {
+            "id": "https://openalex.org/contributor-roles/supervision",
+            "display_name": "Supervision"
+          },
+          {
+            "id": "https://openalex.org/contributor-roles/writing-review-editing",
+            "display_name": "Writing \u2013 review & editing"
+          }
+        ],
+        "raw_author_name": "Guobiao Yao",
+        "raw_affiliation_strings": [
+          "School of Information and Electrical Engineering, Shandong Jianzhu University, Jinan 250101, China"
+        ],
+        "raw_orcid": null,
+        "affiliations": [
+          {
+            "raw_affiliation_string": "School of Information and Electrical Engineering, Shandong Jianzhu University, Jinan 250101, China",
+            "institution_ids": [
+              "https://openalex.org/I44445938"
+            ]
+          }
+        ]
+      }
+    ],
+    "institutions": [],
+    "countries_distinct_count": 1,
+    "institutions_distinct_count": 3,
+    "corresponding_author_ids": [
+      "https://openalex.org/A5003494398"
+    ],
+    "corresponding_institution_ids": [
+      "https://openalex.org/I2800372957"
+    ],
+    "apc_list": {
+      "value": 2400,
+      "currency": "CHF",
+      "value_usd": 2896
+    },
+    "apc_paid": {
+      "value": 2400,
+      "currency": "CHF",
+      "value_usd": 2896
+    },
+    "fwci": 0.5254,
+    "is_authors_truncated": false,
+    "has_fulltext": true,
+    "cited_by_count": 3,
+    "reviewed_by_count": 0,
+    "citation_normalized_percentile": {
+      "value": 0.5707194,
+      "is_in_top_1_percent": false,
+      "is_in_top_10_percent": false
+    },
+    "cited_by_percentile_year": {
+      "min": 95,
+      "max": 97
+    },
+    "biblio": {
+      "volume": "16",
+      "issue": "1",
+      "first_page": "335",
+      "last_page": "335"
+    },
+    "is_retracted": false,
+    "is_pulled": false,
+    "is_paratext": false,
+    "is_xpac": false,
+    "primary_topic": {
+      "id": "https://openalex.org/T10036",
+      "display_name": "Advanced Neural Network Applications",
+      "score": 0.9984999895095825,
+      "subfield": {
+        "id": "https://openalex.org/subfields/1707",
+        "display_name": "Computer Vision and Pattern Recognition"
+      },
+      "field": {
+        "id": "https://openalex.org/fields/17",
+        "display_name": "Computer Science"
+      },
+      "domain": {
+        "id": "https://openalex.org/domains/3",
+        "display_name": "Physical Sciences"
+      }
+    },
+    "topics": [
+      {
+        "id": "https://openalex.org/T10036",
+        "display_name": "Advanced Neural Network Applications",
+        "score": 0.9984999895095825,
+        "subfield": {
+          "id": "https://openalex.org/subfields/1707",
+          "display_name": "Computer Vision and Pattern Recognition"
+        },
+        "field": {
+          "id": "https://openalex.org/fields/17",
+          "display_name": "Computer Science"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/3",
+          "display_name": "Physical Sciences"
+        }
+      },
+      {
+        "id": "https://openalex.org/T10331",
+        "display_name": "Video Surveillance and Tracking Methods",
+        "score": 0.0005000000237487257,
+        "subfield": {
+          "id": "https://openalex.org/subfields/1707",
+          "display_name": "Computer Vision and Pattern Recognition"
+        },
+        "field": {
+          "id": "https://openalex.org/fields/17",
+          "display_name": "Computer Science"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/3",
+          "display_name": "Physical Sciences"
+        }
+      },
+      {
+        "id": "https://openalex.org/T10812",
+        "display_name": "Human Pose and Action Recognition",
+        "score": 9.999999747378752e-05,
+        "subfield": {
+          "id": "https://openalex.org/subfields/1707",
+          "display_name": "Computer Vision and Pattern Recognition"
+        },
+        "field": {
+          "id": "https://openalex.org/fields/17",
+          "display_name": "Computer Science"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/3",
+          "display_name": "Physical Sciences"
+        }
+      }
+    ],
+    "keywords": [
+      {
+        "id": "https://openalex.org/keywords/indoor-occupancy-detection",
+        "display_name": "indoor occupancy detection",
+        "score": 0.9990000128746033
+      },
+      {
+        "id": "https://openalex.org/keywords/yolov8",
+        "display_name": "YOLOv8",
+        "score": 0.8190000057220459
+      },
+      {
+        "id": "https://openalex.org/keywords/lightweight-object-detection",
+        "display_name": "lightweight object detection",
+        "score": 0.9129999876022339
+      },
+      {
+        "id": "https://openalex.org/keywords/gsconv",
+        "display_name": "GSConv",
+        "score": 0.8009999990463257
+      },
+      {
+        "id": "https://openalex.org/keywords/cross-stage-partial-network",
+        "display_name": "CSPNet",
+        "score": 0.7360000014305115
+      },
+      {
+        "id": "https://openalex.org/keywords/model-compression",
+        "display_name": "model compression",
+        "score": 0.503000020980835
+      },
+      {
+        "id": "https://openalex.org/keywords/energy-efficiency",
+        "display_name": "energy efficiency",
+        "score": 0.49399998784065247
+      },
+      {
+        "id": "https://openalex.org/keywords/smart-buildings",
+        "display_name": "smart buildings",
+        "score": 0.7289999723434448
+      },
+      {
+        "id": "https://openalex.org/keywords/indoor-positioning",
+        "display_name": "indoor positioning",
+        "score": 0.8500000238418579
+      }
+    ],
+    "concepts": [
+      {
+        "id": "https://openalex.org/C160331591",
+        "wikidata": "https://www.wikidata.org/wiki/Q7075743",
+        "display_name": "Occupancy",
+        "level": 2,
+        "score": 0.8600000143051147
+      },
+      {
+        "id": "https://openalex.org/C41008148",
+        "wikidata": "https://www.wikidata.org/wiki/Q21198",
+        "display_name": "Computer science",
+        "level": 0,
+        "score": 0.7307000160217285
+      },
+      {
+        "id": "https://openalex.org/C105339364",
+        "wikidata": "https://www.wikidata.org/wiki/Q2297740",
+        "display_name": "Software deployment",
+        "level": 2,
+        "score": 0.5078999996185303
+      },
+      {
+        "id": "https://openalex.org/C46686674",
+        "wikidata": "https://www.wikidata.org/wiki/Q466303",
+        "display_name": "Boosting (machine learning)",
+        "level": 2,
+        "score": 0.4277999997138977
+      },
+      {
+        "id": "https://openalex.org/C79403827",
+        "wikidata": "https://www.wikidata.org/wiki/Q3988",
+        "display_name": "Real-time computing",
+        "level": 1,
+        "score": 0.42149999737739563
+      },
+      {
+        "id": "https://openalex.org/C2776401178",
+        "wikidata": "https://www.wikidata.org/wiki/Q12050496",
+        "display_name": "Feature (linguistics)",
+        "level": 2,
+        "score": 0.4097999930381775
+      },
+      {
+        "id": "https://openalex.org/C154945302",
+        "wikidata": "https://www.wikidata.org/wiki/Q11660",
+        "display_name": "Artificial intelligence",
+        "level": 1,
+        "score": 0.39169999957084656
+      },
+      {
+        "id": "https://openalex.org/C45347329",
+        "wikidata": "https://www.wikidata.org/wiki/Q5166604",
+        "display_name": "Convolution (computer science)",
+        "level": 3,
+        "score": 0.3517000079154968
+      },
+      {
+        "id": "https://openalex.org/C153180895",
+        "wikidata": "https://www.wikidata.org/wiki/Q7148389",
+        "display_name": "Pattern recognition (psychology)",
+        "level": 2,
+        "score": 0.3100999891757965
+      },
+      {
+        "id": "https://openalex.org/C57077369",
+        "wikidata": "https://www.wikidata.org/wiki/Q7075747",
+        "display_name": "Occupancy grid mapping",
+        "level": 4,
+        "score": 0.2971000075340271
+      },
+      {
+        "id": "https://openalex.org/C115051666",
+        "wikidata": "https://www.wikidata.org/wiki/Q6522493",
+        "display_name": "Ranging",
+        "level": 2,
+        "score": 0.28619998693466187
+      },
+      {
+        "id": "https://openalex.org/C2776359362",
+        "wikidata": "https://www.wikidata.org/wiki/Q2145286",
+        "display_name": "Representation (politics)",
+        "level": 3,
+        "score": 0.28519999980926514
+      },
+      {
+        "id": "https://openalex.org/C52622490",
+        "wikidata": "https://www.wikidata.org/wiki/Q1026626",
+        "display_name": "Feature extraction",
+        "level": 2,
+        "score": 0.28110000491142273
+      },
+      {
+        "id": "https://openalex.org/C2776151529",
+        "wikidata": "https://www.wikidata.org/wiki/Q3045304",
+        "display_name": "Object detection",
+        "level": 3,
+        "score": 0.2782000005245209
+      },
+      {
+        "id": "https://openalex.org/C31972630",
+        "wikidata": "https://www.wikidata.org/wiki/Q844240",
+        "display_name": "Computer vision",
+        "level": 1,
+        "score": 0.26739999651908875
+      },
+      {
+        "id": "https://openalex.org/C2742236",
+        "wikidata": "https://www.wikidata.org/wiki/Q924713",
+        "display_name": "Efficient energy use",
+        "level": 2,
+        "score": 0.2515000104904175
+      }
+    ],
+    "mesh": [],
+    "locations_count": 2,
+    "locations": [
+      {
+        "id": "doi:10.3390/app16010335",
+        "doi": "https://doi.org/10.3390/app16010335",
+        "is_oa": true,
+        "landing_page_url": "https://doi.org/10.3390/app16010335",
+        "pdf_url": "https://www.mdpi.com/2076-3417/16/1/335/pdf?version=1766997096",
+        "source": {
+          "id": "https://openalex.org/S4210205812",
+          "display_name": "Applied Sciences",
+          "issn_l": "2076-3417",
+          "issn": [
+            "2076-3417"
+          ],
+          "is_oa": true,
+          "is_in_doaj": true,
+          "is_core": true,
+          "listed_in": [
+            "anvur-class-a",
+            "anvur-scientific",
+            "cwts-core",
+            "doaj",
+            "norway-1",
+            "oarl",
+            "poland-100",
+            "russia-white-list-2",
+            "vabb-shw"
+          ],
+          "host_organization": "https://openalex.org/P4310310987",
+          "host_organization_name": "Multidisciplinary Digital Publishing Institute",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310310987"
+          ],
+          "host_organization_lineage_names": [
+            "Multidisciplinary Digital Publishing Institute"
+          ],
+          "type": "journal"
+        },
+        "license": "cc-by",
+        "license_id": "https://openalex.org/licenses/cc-by",
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Applied Sciences",
+        "raw_type": "journal-article"
+      },
+      {
+        "id": "pmh:oai:doaj.org/article:d85631c7801c4ed28003ecb94fb414e7",
+        "doi": null,
+        "is_oa": false,
+        "landing_page_url": "https://doaj.org/article/d85631c7801c4ed28003ecb94fb414e7",
+        "pdf_url": null,
+        "source": {
+          "id": "https://openalex.org/S4306401280",
+          "display_name": "DOAJ (DOAJ: Directory of Open Access Journals)",
+          "issn_l": null,
+          "issn": null,
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": false,
+          "listed_in": [],
+          "host_organization": null,
+          "host_organization_name": null,
+          "host_organization_lineage": [],
+          "host_organization_lineage_names": [],
+          "type": "repository"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "submittedVersion",
+        "is_accepted": false,
+        "is_published": false,
+        "raw_source_name": "Applied Sciences, Vol 16, Iss 1, p 335 (2025)",
+        "raw_type": "article"
+      }
+    ],
+    "best_oa_location": {
+      "id": "doi:10.3390/app16010335",
+      "doi": "https://doi.org/10.3390/app16010335",
+      "is_oa": true,
+      "landing_page_url": "https://doi.org/10.3390/app16010335",
+      "pdf_url": "https://www.mdpi.com/2076-3417/16/1/335/pdf?version=1766997096",
+      "source": {
+        "id": "https://openalex.org/S4210205812",
+        "display_name": "Applied Sciences",
+        "issn_l": "2076-3417",
+        "issn": [
+          "2076-3417"
+        ],
+        "is_oa": true,
+        "is_in_doaj": true,
+        "is_core": true,
+        "listed_in": [
+          "anvur-class-a",
+          "anvur-scientific",
+          "cwts-core",
+          "doaj",
+          "norway-1",
+          "oarl",
+          "poland-100",
+          "russia-white-list-2",
+          "vabb-shw"
+        ],
+        "host_organization": "https://openalex.org/P4310310987",
+        "host_organization_name": "Multidisciplinary Digital Publishing Institute",
+        "host_organization_lineage": [
+          "https://openalex.org/P4310310987"
+        ],
+        "host_organization_lineage_names": [
+          "Multidisciplinary Digital Publishing Institute"
+        ],
+        "type": "journal"
+      },
+      "license": "cc-by",
+      "license_id": "https://openalex.org/licenses/cc-by",
+      "version": "publishedVersion",
+      "is_accepted": true,
+      "is_published": true,
+      "raw_source_name": "Applied Sciences",
+      "raw_type": "journal-article"
+    },
+    "sustainable_development_goals": [
+      {
+        "display_name": "Sustainable cities and communities",
+        "score": 0.5142999887466431,
+        "id": "https://metadata.un.org/sdg/11"
+      }
+    ],
+    "study_designs": [],
+    "awards": [
+      {
+        "id": "https://openalex.org/G3048513040",
+        "display_name": null,
+        "funder_award_id": "ZR2021QF077",
+        "funder_id": "https://openalex.org/F4320324174",
+        "funder_display_name": "Natural Science Foundation of Shandong Province"
+      },
+      {
+        "id": "https://openalex.org/G3215671400",
+        "display_name": null,
+        "funder_award_id": "2023KJ121",
+        "funder_id": "https://openalex.org/F4320334014",
+        "funder_display_name": "Youth Innovation Technology Project of Higher School in Shandong Province"
+      },
+      {
+        "id": "https://openalex.org/G3338890375",
+        "display_name": null,
+        "funder_award_id": "2022KJ204",
+        "funder_id": "https://openalex.org/F4320334014",
+        "funder_display_name": "Youth Innovation Technology Project of Higher School in Shandong Province"
+      },
+      {
+        "id": "https://openalex.org/G4236338609",
+        "display_name": null,
+        "funder_award_id": "D2024523007",
+        "funder_id": "https://openalex.org/F4320322163",
+        "funder_display_name": "Natural Science Foundation of Hebei Province"
+      },
+      {
+        "id": "https://openalex.org/G7467649855",
+        "display_name": null,
+        "funder_award_id": "ZR2024MF148",
+        "funder_id": "https://openalex.org/F4320324174",
+        "funder_display_name": "Natural Science Foundation of Shandong Province"
+      },
+      {
+        "id": "https://openalex.org/G7729962356",
+        "display_name": null,
+        "funder_award_id": "2022KJ204",
+        "funder_id": "https://openalex.org/F4320324174",
+        "funder_display_name": "Natural Science Foundation of Shandong Province"
+      },
+      {
+        "id": "https://openalex.org/G7817341136",
+        "display_name": null,
+        "funder_award_id": "2023KJ121",
+        "funder_id": "https://openalex.org/F4320324174",
+        "funder_display_name": "Natural Science Foundation of Shandong Province"
+      },
+      {
+        "id": "https://openalex.org/G8623304131",
+        "display_name": null,
+        "funder_award_id": "ZR2024QD012",
+        "funder_id": "https://openalex.org/F4320324174",
+        "funder_display_name": "Natural Science Foundation of Shandong Province"
+      }
+    ],
+    "funders": [
+      {
+        "id": "https://openalex.org/F4320322163",
+        "display_name": "Natural Science Foundation of Hebei Province",
+        "ror": "https://ror.org/01h0zpd94"
+      },
+      {
+        "id": "https://openalex.org/F4320324174",
+        "display_name": "Natural Science Foundation of Shandong Province",
+        "ror": null
+      },
+      {
+        "id": "https://openalex.org/F4320334014",
+        "display_name": "Youth Innovation Technology Project of Higher School in Shandong Province",
+        "ror": null
+      }
+    ],
+    "has_content": {
+      "grobid_xml": true,
+      "pdf": true
+    },
+    "content_urls": {
+      "pdf": "https://content.openalex.org/works/W7117459574.pdf",
+      "grobid_xml": "https://content.openalex.org/works/W7117459574.grobid-xml"
+    },
+    "referenced_works_count": 44,
+    "referenced_works": [
+      "https://openalex.org/W607748843",
+      "https://openalex.org/W2417716951",
+      "https://openalex.org/W2796394553",
+      "https://openalex.org/W2800024193",
+      "https://openalex.org/W2890640908",
+      "https://openalex.org/W2891879399",
+      "https://openalex.org/W2908510526",
+      "https://openalex.org/W2964209782",
+      "https://openalex.org/W2964290048",
+      "https://openalex.org/W2984432074",
+      "https://openalex.org/W2984939694",
+      "https://openalex.org/W2997408160",
+      "https://openalex.org/W3006659185",
+      "https://openalex.org/W3011503342",
+      "https://openalex.org/W3011646287",
+      "https://openalex.org/W3019880883",
+      "https://openalex.org/W3024830384",
+      "https://openalex.org/W3032984651",
+      "https://openalex.org/W3128810001",
+      "https://openalex.org/W3138977901",
+      "https://openalex.org/W3174372618",
+      "https://openalex.org/W3174382741",
+      "https://openalex.org/W3195450376",
+      "https://openalex.org/W3201828441",
+      "https://openalex.org/W3216859942",
+      "https://openalex.org/W4238540509",
+      "https://openalex.org/W4284673243",
+      "https://openalex.org/W4289515924",
+      "https://openalex.org/W4293370956",
+      "https://openalex.org/W4294176143",
+      "https://openalex.org/W4312131279",
+      "https://openalex.org/W4321232185",
+      "https://openalex.org/W4324094220",
+      "https://openalex.org/W4385284367",
+      "https://openalex.org/W4385347322",
+      "https://openalex.org/W4391305486",
+      "https://openalex.org/W4393306826",
+      "https://openalex.org/W4396993803",
+      "https://openalex.org/W4399586820",
+      "https://openalex.org/W4400369013",
+      "https://openalex.org/W4400913393",
+      "https://openalex.org/W4408724338",
+      "https://openalex.org/W4415354967",
+      "https://openalex.org/W7081947165"
+    ],
+    "related_works": [
+      "https://openalex.org/W4294176143",
+      "https://openalex.org/W4415900716",
+      "https://openalex.org/W7161677233",
+      "https://openalex.org/W4402702261",
+      "https://openalex.org/W4413886881",
+      "https://openalex.org/W4404523552",
+      "https://openalex.org/W4411064839",
+      "https://openalex.org/W4413843395",
+      "https://openalex.org/W4403468153",
+      "https://openalex.org/W7208765250"
+    ],
+    "abstract_inverted_index": {
+      "Fast": [
+        0
+      ],
+      "and": [
+        1,
+        11,
+        20,
+        35,
+        45,
+        116,
+        166,
+        190
+      ],
+      "accurate": [
+        2
+      ],
+      "indoor": [
+        3,
+        21,
+        26,
+        60,
+        185
+      ],
+      "occupancy": [
+        4,
+        27,
+        61,
+        186
+      ],
+      "detection": [
+        5,
+        28,
+        41,
+        62
+      ],
+      "is": [
+        6,
+        73,
+        103,
+        132
+      ],
+      "critical": [
+        7
+      ],
+      "for": [
+        8,
+        83
+      ],
+      "energy": [
+        9
+      ],
+      "efficiency": [
+        10
+      ],
+      "emergency": [
+        12
+      ],
+      "rescue": [
+        13
+      ],
+      "in": [
+        14,
+        99,
+        129,
+        187
+      ],
+      "the": [
+        15,
+        76,
+        79,
+        85,
+        96,
+        100,
+        106,
+        109,
+        127,
+        130,
+        153,
+        157,
+        178
+      ],
+      "fields": [
+        16
+      ],
+      "of": [
+        17,
+        78,
+        88
+      ],
+      "smart": [
+        18
+      ],
+      "building": [
+        19
+      ],
+      "positioning.": [
+        22
+      ],
+      "However,": [
+        23
+      ],
+      "existing": [
+        24
+      ],
+      "image-based": [
+        25
+      ],
+      "models": [
+        29
+      ],
+      "often": [
+        30
+      ],
+      "neglect": [
+        31
+      ],
+      "small": [
+        32
+      ],
+      "human": [
+        33
+      ],
+      "targets": [
+        34
+      ],
+      "suffer": [
+        36
+      ],
+      "from": [
+        37
+      ],
+      "large": [
+        38
+      ],
+      "parameters,": [
+        39
+      ],
+      "compromising": [
+        40
+      ],
+      "accuracy,": [
+        42
+      ],
+      "real-time": [
+        43
+      ],
+      "performance,": [
+        44
+      ],
+      "deployment": [
+        46
+      ],
+      "on": [
+        47,
+        65,
+        142,
+        152
+      ],
+      "resource-constrained": [
+        48
+      ],
+      "devices.": [
+        49
+      ],
+      "To": [
+        50
+      ],
+      "address": [
+        51
+      ],
+      "these": [
+        52
+      ],
+      "issues,": [
+        53
+      ],
+      "this": [
+        54
+      ],
+      "study": [
+        55
+      ],
+      "proposes": [
+        56
+      ],
+      "a": [
+        57,
+        69,
+        117,
+        146,
+        188
+      ],
+      "modified": [
+        58,
+        158
+      ],
+      "lightweight": [
+        59,
+        159
+      ],
+      "model": [
+        63,
+        82,
+        182
+      ],
+      "based": [
+        64,
+        141
+      ],
+      "YOLO": [
+        66,
+        80,
+        160
+      ],
+      "v8.": [
+        67
+      ],
+      "Firstly,": [
+        68
+      ],
+      "patch": [
+        70
+      ],
+      "expanding": [
+        71
+      ],
+      "layer": [
+        72
+      ],
+      "added": [
+        74
+      ],
+      "to": [
+        75,
+        134,
+        177
+      ],
+      "neck": [
+        77,
+        102,
+        131
+      ],
+      "v8": [
+        81,
+        161
+      ],
+      "reshaping": [
+        84
+      ],
+      "feature": [
+        86,
+        93
+      ],
+      "maps": [
+        87
+      ],
+      "adjacent": [
+        89
+      ],
+      "dimensions": [
+        90
+      ],
+      "into": [
+        91
+      ],
+      "higher-resolution": [
+        92
+      ],
+      "maps.": [
+        94
+      ],
+      "Secondly,": [
+        95
+      ],
+      "standard": [
+        97
+      ],
+      "convolution": [
+        98
+      ],
+      "original": [
+        101
+      ],
+      "replaced": [
+        104
+      ],
+      "with": [
+        105,
+        138
+      ],
+      "GSConv,": [
+        107,
+        143
+      ],
+      "boosting": [
+        108
+      ],
+      "non-linear": [
+        110
+      ],
+      "representation": [
+        111
+      ],
+      "by": [
+        112,
+        145,
+        164,
+        169,
+        174
+      ],
+      "adding": [
+        113
+      ],
+      "DSC": [
+        114
+      ],
+      "layers": [
+        115
+      ],
+      "shuffle": [
+        118
+      ],
+      "operation,": [
+        119
+      ],
+      "efficiently": [
+        120
+      ],
+      "preserving": [
+        121
+      ],
+      "hidden": [
+        122
+      ],
+      "connections": [
+        123
+      ],
+      "between": [
+        124
+      ],
+      "channels.": [
+        125
+      ],
+      "Additionally,": [
+        126
+      ],
+      "VoV-GSCSP": [
+        128
+      ],
+      "designed": [
+        133
+      ],
+      "adopt": [
+        135
+      ],
+      "one-shot": [
+        136
+      ],
+      "aggregation": [
+        137
+      ],
+      "GS": [
+        139
+      ],
+      "bottlenecks": [
+        140
+      ],
+      "followed": [
+        144
+      ],
+      "cross-stage": [
+        147
+      ],
+      "partial": [
+        148
+      ],
+      "network": [
+        149
+      ],
+      "module.": [
+        150
+      ],
+      "Experiments": [
+        151
+      ],
+      "SCUT-HEAD": [
+        154
+      ],
+      "dataset": [
+        155
+      ],
+      "show": [
+        156
+      ],
+      "reduces": [
+        162
+      ],
+      "parameters": [
+        163
+      ],
+      "9.3%": [
+        165
+      ],
+      "computational": [
+        167
+      ],
+      "complexity": [
+        168
+      ],
+      "8.6%,": [
+        170
+      ],
+      "while": [
+        171
+      ],
+      "increasing": [
+        172
+      ],
+      "mAP50": [
+        173
+      ],
+      "1.4%": [
+        175
+      ],
+      "compared": [
+        176
+      ],
+      "baseline.": [
+        179
+      ],
+      "The": [
+        180
+      ],
+      "proposed": [
+        181
+      ],
+      "can": [
+        183
+      ],
+      "detect": [
+        184
+      ],
+      "fast": [
+        189
+      ],
+      "precise": [
+        191
+      ],
+      "manner.": [
+        192
+      ]
+    },
+    "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W7117459574",
+    "counts_by_year": [
+      {
+        "year": 2026,
+        "cited_by_count": 3
+      }
+    ],
+    "updated_date": "2026-11-22T12:46:00.618207",
+    "created_date": "2025-12-29T00:00:00"
+  },
+  {
+    "id": "https://openalex.org/W4403126293",
+    "doi": "https://doi.org/10.1109/wconf61366.2024.10691999",
+    "title": "Enhancing Energy Efficiency in Commercial Office Buildings: A Smart IoT and Machine Vision Approach",
+    "display_name": "Enhancing Energy Efficiency in Commercial Office Buildings: A Smart IoT and Machine Vision Approach",
+    "alternate_titles": [],
+    "relevance_score": 47.773586,
+    "publication_year": 2024,
+    "publication_date": "2024-07-12",
+    "ids": {
+      "openalex": "https://openalex.org/W4403126293",
+      "doi": "https://doi.org/10.1109/wconf61366.2024.10691999"
+    },
+    "language": "en",
+    "primary_location": {
+      "id": "doi:10.1109/wconf61366.2024.10691999",
+      "doi": "https://doi.org/10.1109/wconf61366.2024.10691999",
+      "is_oa": false,
+      "landing_page_url": "https://doi.org/10.1109/wconf61366.2024.10691999",
+      "pdf_url": null,
+      "source": {
+        "id": "https://openalex.org/S7407096119",
+        "display_name": "World Conference on Communication & Computing (WCONF)",
+        "issn_l": null,
+        "issn": null,
+        "is_oa": false,
+        "is_in_doaj": false,
+        "is_core": false,
+        "listed_in": [],
+        "host_organization": "https://openalex.org/P4310319808",
+        "host_organization_name": "Institute of Electrical and Electronics Engineers",
+        "host_organization_lineage": [
+          "https://openalex.org/P4310319808"
+        ],
+        "host_organization_lineage_names": [
+          "Institute of Electrical and Electronics Engineers"
+        ],
+        "type": "conference"
+      },
+      "license": null,
+      "license_id": null,
+      "version": "publishedVersion",
+      "is_accepted": true,
+      "is_published": true,
+      "raw_source_name": "2024 2nd World Conference on Communication &amp;amp; Computing (WCONF)",
+      "raw_type": "proceedings-article"
+    },
+    "parent_works": [
+      {
+        "id": "https://openalex.org/W4403124023",
+        "display_name": "2024 2nd World Conference on Communication & Computing (WCONF)",
+        "relationship": "volume",
+        "link_type": "volume"
+      }
+    ],
+    "lineage": [
+      "https://openalex.org/W4403126293",
+      "https://openalex.org/W4403124023"
+    ],
+    "child_works_count": 0,
+    "pull_notice_works": [],
+    "type": "conference-paper",
+    "is_traditional": true,
+    "indexed_in": [
+      "crossref"
+    ],
+    "open_access": {
+      "is_oa": false,
+      "oa_status": "closed",
+      "oa_url": null,
+      "any_repository_has_fulltext": false
+    },
+    "authorships": [
+      {
+        "author_position": "first",
+        "author": {
+          "id": null,
+          "display_name": "Sushrut Madhav Patankar",
+          "type": null,
+          "orcid": null,
+          "observed_orcids": []
+        },
+        "acted_on_behalf_of": [],
+        "institutions": [],
+        "countries": [],
+        "is_corresponding": false,
+        "contributor_roles": [],
+        "raw_author_name": "Sushrut Madhav Patankar",
+        "raw_affiliation_strings": [
+          "PAHER University,Udaipur,Rajasthan,India"
+        ],
+        "raw_orcid": null,
+        "affiliations": [
+          {
+            "raw_affiliation_string": "PAHER University,Udaipur,Rajasthan,India",
+            "institution_ids": []
+          }
+        ]
+      },
+      {
+        "author_position": "middle",
+        "author": {
+          "id": "https://openalex.org/A5068056401",
+          "display_name": "Raju Kumar Swami",
+          "type": null,
+          "orcid": "https://orcid.org/0000-0002-8359-542X",
+          "observed_orcids": [
+            "https://orcid.org/0000-0002-8359-542X"
+          ]
+        },
+        "acted_on_behalf_of": [],
+        "institutions": [],
+        "countries": [],
+        "is_corresponding": false,
+        "contributor_roles": [],
+        "raw_author_name": "Raju Kumar Swami",
+        "raw_affiliation_strings": [
+          "PAHER University,Udaipur,Rajasthan,India"
+        ],
+        "raw_orcid": null,
+        "affiliations": [
+          {
+            "raw_affiliation_string": "PAHER University,Udaipur,Rajasthan,India",
+            "institution_ids": []
+          }
+        ]
+      },
+      {
+        "author_position": "last",
+        "author": {
+          "id": "https://openalex.org/A5021018643",
+          "display_name": "Sameer Suresh Nanivadekar",
+          "type": null,
+          "orcid": "https://orcid.org/0000-0002-7498-8336",
+          "observed_orcids": [
+            "https://orcid.org/0000-0002-7498-8336"
+          ]
+        },
+        "acted_on_behalf_of": [],
+        "institutions": [],
+        "countries": [],
+        "is_corresponding": false,
+        "contributor_roles": [],
+        "raw_author_name": "Sameer Nanivadekar",
+        "raw_affiliation_strings": [
+          "A P Shah Institute of Technology,Thane,Maharashtra,India"
+        ],
+        "raw_orcid": null,
+        "affiliations": [
+          {
+            "raw_affiliation_string": "A P Shah Institute of Technology,Thane,Maharashtra,India",
+            "institution_ids": []
+          }
+        ]
+      }
+    ],
+    "institutions": [],
+    "countries_distinct_count": 0,
+    "institutions_distinct_count": 0,
+    "corresponding_author_ids": [],
+    "corresponding_institution_ids": [],
+    "apc_list": null,
+    "apc_paid": null,
+    "fwci": 4.2737,
+    "is_authors_truncated": false,
+    "has_fulltext": false,
+    "cited_by_count": 6,
+    "reviewed_by_count": 0,
+    "citation_normalized_percentile": {
+      "value": 0.93815295,
+      "is_in_top_1_percent": false,
+      "is_in_top_10_percent": true
+    },
+    "cited_by_percentile_year": {
+      "min": 89,
+      "max": 97
+    },
+    "biblio": {
+      "volume": null,
+      "issue": null,
+      "first_page": "1",
+      "last_page": "5"
+    },
+    "is_retracted": false,
+    "is_pulled": false,
+    "is_paratext": false,
+    "is_xpac": false,
+    "primary_topic": {
+      "id": "https://openalex.org/T10121",
+      "display_name": "Building Energy and Comfort Optimization",
+      "score": 0.9307000041007996,
+      "subfield": {
+        "id": "https://openalex.org/subfields/2215",
+        "display_name": "Building and Construction"
+      },
+      "field": {
+        "id": "https://openalex.org/fields/22",
+        "display_name": "Engineering"
+      },
+      "domain": {
+        "id": "https://openalex.org/domains/3",
+        "display_name": "Physical Sciences"
+      }
+    },
+    "topics": [
+      {
+        "id": "https://openalex.org/T10121",
+        "display_name": "Building Energy and Comfort Optimization",
+        "score": 0.9307000041007996,
+        "subfield": {
+          "id": "https://openalex.org/subfields/2215",
+          "display_name": "Building and Construction"
+        },
+        "field": {
+          "id": "https://openalex.org/fields/22",
+          "display_name": "Engineering"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/3",
+          "display_name": "Physical Sciences"
+        }
+      },
+      {
+        "id": "https://openalex.org/T12222",
+        "display_name": "IoT-based Smart Home Systems",
+        "score": 0.04560000076889992,
+        "subfield": {
+          "id": "https://openalex.org/subfields/2208",
+          "display_name": "Electrical and Electronic Engineering"
+        },
+        "field": {
+          "id": "https://openalex.org/fields/22",
+          "display_name": "Engineering"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/3",
+          "display_name": "Physical Sciences"
+        }
+      },
+      {
+        "id": "https://openalex.org/T13263",
+        "display_name": "Building energy efficiency and sustainability",
+        "score": 0.004600000102072954,
+        "subfield": {
+          "id": "https://openalex.org/subfields/2215",
+          "display_name": "Building and Construction"
+        },
+        "field": {
+          "id": "https://openalex.org/fields/22",
+          "display_name": "Engineering"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/3",
+          "display_name": "Physical Sciences"
+        }
+      }
+    ],
+    "keywords": [
+      {
+        "id": "https://openalex.org/keywords/commercial-office-buildings",
+        "display_name": "commercial office buildings",
+        "score": 0.7080000042915344
+      },
+      {
+        "id": "https://openalex.org/keywords/building-energy-efficiency",
+        "display_name": "building energy efficiency",
+        "score": 0.9229999780654907
+      },
+      {
+        "id": "https://openalex.org/keywords/internet-of-things",
+        "display_name": "Internet of Things",
+        "score": 0.7960000038146973
+      },
+      {
+        "id": "https://openalex.org/keywords/machine-vision",
+        "display_name": "machine vision",
+        "score": 0.9800000190734863
+      },
+      {
+        "id": "https://openalex.org/keywords/yolo",
+        "display_name": "YOLO",
+        "score": 0.8939999938011169
+      },
+      {
+        "id": "https://openalex.org/keywords/occupancy-detection",
+        "display_name": "occupancy detection",
+        "score": 0.9549999833106995
+      },
+      {
+        "id": "https://openalex.org/keywords/cctv-video-analysis",
+        "display_name": "CCTV video analysis",
+        "score": 0.4569999873638153
+      },
+      {
+        "id": "https://openalex.org/keywords/ambient-light-sensing",
+        "display_name": "ambient light sensing",
+        "score": 0.7960000038146973
+      },
+      {
+        "id": "https://openalex.org/keywords/lighting-control",
+        "display_name": "lighting control",
+        "score": 0.6990000009536743
+      },
+      {
+        "id": "https://openalex.org/keywords/hvac-control",
+        "display_name": "HVAC control",
+        "score": 0.9240000247955322
+      },
+      {
+        "id": "https://openalex.org/keywords/indoor-temperature-control",
+        "display_name": "indoor temperature control",
+        "score": 0.42399999499320984
+      },
+      {
+        "id": "https://openalex.org/keywords/occupant-comfort",
+        "display_name": "occupant comfort",
+        "score": 0.8960000276565552
+      }
+    ],
+    "concepts": [
+      {
+        "id": "https://openalex.org/C2742236",
+        "wikidata": "https://www.wikidata.org/wiki/Q924713",
+        "display_name": "Efficient energy use",
+        "level": 2,
+        "score": 0.6535666584968567
+      },
+      {
+        "id": "https://openalex.org/C81860439",
+        "wikidata": "https://www.wikidata.org/wiki/Q251212",
+        "display_name": "Internet of Things",
+        "level": 2,
+        "score": 0.6173641681671143
+      },
+      {
+        "id": "https://openalex.org/C41008148",
+        "wikidata": "https://www.wikidata.org/wiki/Q21198",
+        "display_name": "Computer science",
+        "level": 0,
+        "score": 0.5779555439949036
+      },
+      {
+        "id": "https://openalex.org/C5339829",
+        "wikidata": "https://www.wikidata.org/wiki/Q1425977",
+        "display_name": "Machine vision",
+        "level": 2,
+        "score": 0.4906448423862457
+      },
+      {
+        "id": "https://openalex.org/C170154142",
+        "wikidata": "https://www.wikidata.org/wiki/Q150737",
+        "display_name": "Architectural engineering",
+        "level": 1,
+        "score": 0.42878293991088867
+      },
+      {
+        "id": "https://openalex.org/C186370098",
+        "wikidata": "https://www.wikidata.org/wiki/Q442787",
+        "display_name": "Energy (signal processing)",
+        "level": 2,
+        "score": 0.42704737186431885
+      },
+      {
+        "id": "https://openalex.org/C2777103469",
+        "wikidata": "https://www.wikidata.org/wiki/Q1231558",
+        "display_name": "Smart city",
+        "level": 3,
+        "score": 0.42149972915649414
+      },
+      {
+        "id": "https://openalex.org/C76155785",
+        "wikidata": "https://www.wikidata.org/wiki/Q418",
+        "display_name": "Telecommunications",
+        "level": 1,
+        "score": 0.3556230068206787
+      },
+      {
+        "id": "https://openalex.org/C38652104",
+        "wikidata": "https://www.wikidata.org/wiki/Q3510521",
+        "display_name": "Computer security",
+        "level": 1,
+        "score": 0.3281205892562866
+      },
+      {
+        "id": "https://openalex.org/C127413603",
+        "wikidata": "https://www.wikidata.org/wiki/Q11023",
+        "display_name": "Engineering",
+        "level": 0,
+        "score": 0.2052585482597351
+      },
+      {
+        "id": "https://openalex.org/C154945302",
+        "wikidata": "https://www.wikidata.org/wiki/Q11660",
+        "display_name": "Artificial intelligence",
+        "level": 1,
+        "score": 0.2001950740814209
+      },
+      {
+        "id": "https://openalex.org/C119599485",
+        "wikidata": "https://www.wikidata.org/wiki/Q43035",
+        "display_name": "Electrical engineering",
+        "level": 1,
+        "score": 0.13435021042823792
+      },
+      {
+        "id": "https://openalex.org/C33923547",
+        "wikidata": "https://www.wikidata.org/wiki/Q395",
+        "display_name": "Mathematics",
+        "level": 0,
+        "score": 0.0
+      },
+      {
+        "id": "https://openalex.org/C105795698",
+        "wikidata": "https://www.wikidata.org/wiki/Q12483",
+        "display_name": "Statistics",
+        "level": 1,
+        "score": 0.0
+      }
+    ],
+    "mesh": [],
+    "locations_count": 1,
+    "locations": [
+      {
+        "id": "doi:10.1109/wconf61366.2024.10691999",
+        "doi": "https://doi.org/10.1109/wconf61366.2024.10691999",
+        "is_oa": false,
+        "landing_page_url": "https://doi.org/10.1109/wconf61366.2024.10691999",
+        "pdf_url": null,
+        "source": {
+          "id": "https://openalex.org/S7407096119",
+          "display_name": "World Conference on Communication & Computing (WCONF)",
+          "issn_l": null,
+          "issn": null,
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": false,
+          "listed_in": [],
+          "host_organization": "https://openalex.org/P4310319808",
+          "host_organization_name": "Institute of Electrical and Electronics Engineers",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310319808"
+          ],
+          "host_organization_lineage_names": [
+            "Institute of Electrical and Electronics Engineers"
+          ],
+          "type": "conference"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "2024 2nd World Conference on Communication &amp;amp; Computing (WCONF)",
+        "raw_type": "proceedings-article"
+      }
+    ],
+    "best_oa_location": null,
+    "sustainable_development_goals": [
+      {
+        "display_name": "Sustainable cities and communities",
+        "score": 0.7250000238418579,
+        "id": "https://metadata.un.org/sdg/11"
+      },
+      {
+        "display_name": "Industry, innovation and infrastructure",
+        "score": 0.6930999755859375,
+        "id": "https://metadata.un.org/sdg/9"
+      }
+    ],
+    "study_designs": [],
+    "awards": [],
+    "funders": [],
+    "has_content": {
+      "grobid_xml": false,
+      "pdf": false
+    },
+    "content_urls": null,
+    "referenced_works_count": 15,
+    "referenced_works": [
+      "https://openalex.org/W2033548062",
+      "https://openalex.org/W2554487604",
+      "https://openalex.org/W2560808172",
+      "https://openalex.org/W2883753518",
+      "https://openalex.org/W2897679627",
+      "https://openalex.org/W2950343382",
+      "https://openalex.org/W3005145900",
+      "https://openalex.org/W3047664514",
+      "https://openalex.org/W3047717419",
+      "https://openalex.org/W3093040599",
+      "https://openalex.org/W3096739239",
+      "https://openalex.org/W3137950519",
+      "https://openalex.org/W3144440823",
+      "https://openalex.org/W4292085628",
+      "https://openalex.org/W4293055438"
+    ],
+    "related_works": [
+      "https://openalex.org/W4413557091",
+      "https://openalex.org/W4401258161",
+      "https://openalex.org/W7217877011",
+      "https://openalex.org/W4406411821",
+      "https://openalex.org/W4413122031",
+      "https://openalex.org/W4409724903",
+      "https://openalex.org/W2571641669",
+      "https://openalex.org/W4391184566",
+      "https://openalex.org/W7083324421",
+      "https://openalex.org/W7218205557"
+    ],
+    "abstract_inverted_index": {
+      "Commercial": [
+        0
+      ],
+      "office": [
+        1,
+        112
+      ],
+      "buildings": [
+        2,
+        139
+      ],
+      "often": [
+        3
+      ],
+      "waste": [
+        4
+      ],
+      "substantial": [
+        5
+      ],
+      "energy": [
+        6,
+        36,
+        118,
+        145
+      ],
+      "due": [
+        7
+      ],
+      "to": [
+        8,
+        30,
+        88,
+        130,
+        143
+      ],
+      "the": [
+        9,
+        45,
+        59,
+        72,
+        78,
+        141
+      ],
+      "inefficient": [
+        10
+      ],
+      "use": [
+        11
+      ],
+      "of": [
+        12,
+        23,
+        107
+      ],
+      "HVAC": [
+        13,
+        90
+      ],
+      "and": [
+        14,
+        26,
+        34,
+        75,
+        83,
+        97
+      ],
+      "lighting": [
+        15,
+        76,
+        82
+      ],
+      "systems.": [
+        16
+      ],
+      "This": [
+        17
+      ],
+      "paper": [
+        18
+      ],
+      "introduces": [
+        19
+      ],
+      "an": [
+        20,
+        103
+      ],
+      "innovative": [
+        21
+      ],
+      "Internet": [
+        22
+      ],
+      "Things": [
+        24
+      ],
+      "(IoT)": [
+        25
+      ],
+      "Machine": [
+        27
+      ],
+      "Vision-based": [
+        28
+      ],
+      "system": [
+        29,
+        39,
+        79,
+        122
+      ],
+      "combat": [
+        31
+      ],
+      "this": [
+        32,
+        121,
+        136
+      ],
+      "issue": [
+        33
+      ],
+      "improve": [
+        35
+      ],
+      "efficiency.": [
+        37
+      ],
+      "The": [
+        38
+      ],
+      "combines": [
+        40
+      ],
+      "real-time": [
+        41,
+        131
+      ],
+      "occupancy": [
+        42,
+        74,
+        132
+      ],
+      "detection": [
+        43,
+        52
+      ],
+      "using": [
+        44
+      ],
+      "You": [
+        46
+      ],
+      "Only": [
+        47
+      ],
+      "Look": [
+        48
+      ],
+      "Once": [
+        49
+      ],
+      "(YOLO)": [
+        50
+      ],
+      "object": [
+        51
+      ],
+      "method": [
+        53
+      ],
+      "with": [
+        54
+      ],
+      "CCTV": [
+        55
+      ],
+      "footage": [
+        56
+      ],
+      "obtained": [
+        57
+      ],
+      "through": [
+        58
+      ],
+      "ESP32": [
+        60
+      ],
+      "cam": [
+        61
+      ],
+      "module.": [
+        62
+      ],
+      "Additionally,": [
+        63
+      ],
+      "machine": [
+        64
+      ],
+      "vision": [
+        65
+      ],
+      "technology": [
+        66
+      ],
+      "evaluates": [
+        67
+      ],
+      "ambient": [
+        68
+      ],
+      "light": [
+        69
+      ],
+      "conditions.": [
+        70
+      ],
+      "Leveraging": [
+        71
+      ],
+      "gathered": [
+        73
+      ],
+      "data,": [
+        77
+      ],
+      "autonomously": [
+        80
+      ],
+      "controls": [
+        81
+      ],
+      "employs": [
+        84
+      ],
+      "a": [
+        85,
+        124
+      ],
+      "novel": [
+        86
+      ],
+      "algorithm": [
+        87
+      ],
+      "regulate": [
+        89
+      ],
+      "activation": [
+        91
+      ],
+      "for": [
+        92,
+        111
+      ],
+      "cooling,": [
+        93
+      ],
+      "factoring": [
+        94
+      ],
+      "in": [
+        95
+      ],
+      "indoor": [
+        96
+      ],
+      "outdoor": [
+        98
+      ],
+      "temperatures.": [
+        99
+      ],
+      "Our": [
+        100
+      ],
+      "approach": [
+        101
+      ],
+      "achieved": [
+        102
+      ],
+      "impressive": [
+        104
+      ],
+      "accuracy": [
+        105
+      ],
+      "rate": [
+        106
+      ],
+      "96.31%.": [
+        108
+      ],
+      "Specifically": [
+        109
+      ],
+      "designed": [
+        110
+      ],
+      "environments": [
+        113
+      ],
+      "where": [
+        114
+      ],
+      "occupants": [
+        115
+      ],
+      "typically": [
+        116
+      ],
+      "prioritize": [
+        117
+      ],
+      "conservation": [
+        119
+      ],
+      "less,": [
+        120
+      ],
+      "offers": [
+        123
+      ],
+      "discreet": [
+        125
+      ],
+      "solution": [
+        126
+      ],
+      "that": [
+        127
+      ],
+      "dynamically": [
+        128
+      ],
+      "adjusts": [
+        129
+      ],
+      "patterns.": [
+        133
+      ],
+      "By": [
+        134
+      ],
+      "implementing": [
+        135
+      ],
+      "system,": [
+        137
+      ],
+      "commercial": [
+        138
+      ],
+      "have": [
+        140
+      ],
+      "potential": [
+        142
+      ],
+      "reduce": [
+        144
+      ],
+      "consumption": [
+        146
+      ],
+      "while": [
+        147
+      ],
+      "ensuring": [
+        148
+      ],
+      "occupant": [
+        149
+      ],
+      "comfort": [
+        150
+      ],
+      "is": [
+        151
+      ],
+      "maintained": [
+        152
+      ],
+      "significantly.": [
+        153
+      ]
+    },
+    "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4403126293",
+    "counts_by_year": [
+      {
+        "year": 2026,
+        "cited_by_count": 1
+      },
+      {
+        "year": 2025,
+        "cited_by_count": 5
+      }
+    ],
+    "updated_date": "2026-11-22T12:46:00.618207",
+    "created_date": "2024-10-05T00:00:00"
+  }
+]
