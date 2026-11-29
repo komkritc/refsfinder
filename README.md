@@ -1,11 +1,11 @@
 # OpenAlex Paper Fetcher v1.0
 
 <p align="center">
-  <img src="images/main.png" width="80%" alt="Main interface">
+  <img src="images/main.png" width="80%" alt="API Usage Overview dashboard">
 </p>
 
 <p align="center">
-  <img src="images/main2.png" width="80%" alt="Paper Explorer">
+  <img src="images/main2.png" width="80%" alt="Paper Explorer with PDF selection">
 </p>
 
 ---
@@ -52,6 +52,20 @@ OpenAlex Paper Fetcher เป็นแอปพลิเคชัน GUI ที�
 - ตรวจจับรายการซ้ำ และแสดงสถานะ เช่น `VALID`, `DOI NOT FOUND`, `PAPER NOT FOUND`, `POSSIBLE DUPLICATE`, `UNVERIFIED`
 - ลบรายการที่ไม่ถูกต้องหรือซ้ำซ้อน ส่งออกรายงาน CSV/Excel และบันทึกเป็นไฟล์ `.bib` ใหม่
 - ไฟล์ต้นฉบับไม่ถูกแก้ไขโดยอัตโนมัติ
+
+---
+
+## ภาพหน้าจอ
+
+### แท็บ API Usage Overview
+![API Usage Overview](images/main.png)
+
+*แดชบอร์ดแสดงการใช้งาน OpenAlex API แบบสด พร้อมงบประมาณ เครดิต และต้นทุนต่อ endpoint*
+
+### Paper Explorer
+![Paper Explorer](images/main2.png)
+
+*การ์ดแสดงผลเอกสาร พร้อมช่องเลือกสำหรับดาวน์โหลด PDF, Select all visible และปุ่มดาวน์โหลดทั้งหมด*
 
 ---
 
